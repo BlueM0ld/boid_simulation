@@ -1,6 +1,42 @@
+# Gradle build outputs
+/build/
+/out/
 
-# Ignore Gradle project-specific cache directory
-.gradle
+# Gradle wrapper jar
+/gradle/wrapper/gradle-wrapper.jar
 
-# Ignore Gradle build output directory
-build
+# Gradle cache
+.gradle/
+
+# Eclipse IDE
+.project
+.classpath
+.settings/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+out/
+
+# MacOS system files
+.DS_Store
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+
+# Compiled class files
+*.class
+
+# Generated Javadoc
+/docs/
+
+# Generated application jar/war/ear
+*.jar
+*.war
+*.ear
